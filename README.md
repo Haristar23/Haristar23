@@ -1,16 +1,68 @@
-## Hi there 👋
+# Hi, I'm Harisudhan S 👋
 
-<!--
-**Haristar23/Haristar23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hardware Design • PCB Design • Embedded Systems
 
-Here are some ideas to get you started:
+I'm an Electronics and Communication Engineering student passionate about hardware design, PCB design, and embedded systems. I enjoy turning ideas into working electronic circuits and continuously improving my skills through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Current Project
+
+### Queaky STEM Toy
+
+I recreated the **Queaky STEM Toy** by designing and assembling its electronic circuit using a 555 Timer IC. I'm now working on designing a custom PCB to make the circuit more compact, reliable, and easier to assemble.
+
+**What I'm learning through this project:**
+- Electronic Circuit Design
+- PCB Design with KiCad
+- Component Selection
+- Soldering & Prototyping
+- Hardware Testing
+
+---
+
+## 🛠 Skills
+
+### Hardware
+- Electronic Circuit Design
+- PCB Design
+- Embedded Systems
+- Digital Electronics
+
+### Programming
+- C
+- Python
+- Verilog HDL
+
+### Tools
+- KiCad
+- Arduino IDE
+- VS Code
+- Git & GitHub
+
+---
+
+## 🌱 Currently Learning
+
+- PCB Design
+- Embedded Systems
+- Verilog HDL
+- Digital Electronics
+- Hardware Design
+
+---
+
+## 🎯 Goal
+
+To become a Hardware Design Engineer specializing in electronic product development and PCB design.
+
+---
+
+## 📫 Connect with Me
+
+- 📧 harisudhan00003@gmail.com
+- 💼 www.linkedin.com/in/harisudhan-s-b45306337
+
+---
+
+> *"Learning by building. Improving with every project."*
